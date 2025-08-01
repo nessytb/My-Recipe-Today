@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🍲 My Recipe Today</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🍲 My Recipe Today</h1>
+    <p>Enter the ingredients you have, and we will suggest recipes!</p>
+
+    <div class="input-area">
+      <input type="text" id="ingredientsInput" placeholder="e.g., egg, tomato, cheese">
+      <button onclick="searchRecipes()">Search Recipes</button>
+    </div>
+
+    <div id="results" class="results">
+
+
+    </div>
+
+    <p class="footer-note">Made with ❤️ | <a href="https://spoonacular.com/food-api" target="_blank">Powered by Spoonacular API</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
